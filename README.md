@@ -33,10 +33,31 @@ Alongside engineering, I research computational healthcare, exploring how deep l
 - **Trustworthy AI** — Explainability, uncertainty estimation, robustness, model evaluation and evidence-based decision-making.
 - **Deep Learning** — Vision Transformers, hybrid neural architectures, multimodal learning and self-supervised representation learning.
 
-- ## 📚 **Research Papers**:
-  - [Mental Health Diagnosis From Voice Data Using Convolutional Neural Networks and Vision Transformers](https://doi.org/10.1016/j.jvoice.2024.10.010)
- 
-  - [Using Computer Vision for Skin Disease Diagnosis in Bangladesh Enhancing Interpretability and Transparency in Deep Learning Models for Skin Cancer Classification](https://doi.org/10.48550/arXiv.2501.18161)
+## 📚 Research Publications
+
+**Journal Article**
+
+- [Mental Health Diagnosis From Voice Data Using Convolutional Neural Networks and Vision Transformers](https://doi.org/10.1016/j.jvoice.2024.10.010)  
+  *Journal of Voice, Elsevier · 2024*  
+  Hybrid CNN–ViT architecture for Bengali voice-based mental health assessment.
+
+**Preprints**
+
+- [A Novel Transfer Learning Approach for Mental Stability Classification from Voice Signal](https://arxiv.org/abs/2601.16793)  
+  *arXiv · 2026*  
+  Transfer learning and subject-independent evaluation for voice classification.
+
+- [Using Computer Vision for Skin Disease Diagnosis in Bangladesh](https://arxiv.org/abs/2501.18161)  
+  *arXiv · 2025*  
+  Deep learning and interpretable skin cancer classification.
+
+**Research Dataset**
+
+- [Bengali Vocal Spectrum (BVS): A Bengali Voice Dataset for Psychological Stability Analysis](https://data.mendeley.com/datasets/s5j25b5tjk/2)  
+  *Mendeley Data · Version 2 · 28 January 2025* · [DOI 10.17632/s5j25b5tjk.2](https://doi.org/10.17632/s5j25b5tjk.2)  
+  85 Bengali voice recordings totaling approximately 4.65 hours, with spectrograms generated from two-second audio segments.
+
+**Research profiles:** [Google Scholar](https://scholar.google.com/citations?user=ORj6wioAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Rafiul-Islam-13) · [ORCID](https://orcid.org/0009-0008-6299-5505)
 
 ---
 
