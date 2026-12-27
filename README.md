@@ -14,9 +14,11 @@
 
 ---
 
-I’m a computer science researcher and applied ML engineer working at the intersection of **computational healthcare** and **trustworthy AI**.My core research treats **voice analysis as a vision-driven learning problem**—transforming Bengali speech into **time–frequency representations** (log-mel / mel spectrograms) and learning with **CNNs, Vision Transformers (ViTs), and hybrid CNN–Transformer models** to support **scalable, clinically meaningful, and interpretable** psychological stability assessment.
+I’m a machine learning engineer and computer science researcher based in Dhaka, Bangladesh. I build AI systems that operate in real-world environments, from multi-camera video analytics and edge-based OCR to autonomous agents and enterprise workflow automation.
 
-Alongside research, I build **production-grade, real-time computer vision systems** for industrial safety, compliance, inspection, and anomaly detection—designed with a **validation-first** mindset (temporal reasoning, state machines, evidence logging, and robust deployment).
+My engineering work spans industrial safety, banking, logistics, manufacturing and retail. I’m particularly interested in what makes AI reliable after deployment — handling unreliable camera feeds, reducing false alarms, optimizing inference on constrained hardware and making automated decisions traceable.
+
+Alongside engineering, I research computational healthcare, exploring how deep learning and vision transformers can help assess mental health through Bengali speech. My research has appeared in the **Journal of Voice** and on **arXiv**.
 
 ---
 
