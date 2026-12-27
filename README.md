@@ -75,43 +75,49 @@ Alongside engineering, I research computational healthcare, exploring how deep l
 
 ---
 
-## 🏭 Industrial / Production AI Projects (Real-time Computer Vision)
+## 🏭 Industrial & Production AI Projects
 
-> End-to-end systems: detection → tracking → OCR/pose/depth → temporal logic → validation → evidence → API integration → edge deployment.
+### VisionX · Edge video analytics
 
-1. **Track My Container — Multi-Stage Container Identification (Edge AI)**  
-   - Fisheye undistortion + oriented bounding box detection + crop pairing logic.
-   - OCR with PaddleOCR + ISO 6346 check-digit validation + prefix-correction heuristics.
-   - Real-time serial/API integration on edge devices for robust container ID capture.
+I lead the computer vision team building a **25-module platform** for live video analytics, including people counting, protective equipment checks, fall detection and cross-camera tracking.
 
-2. **Bangla ANPR (Automatic Number Plate Recognition) — Real-Time Pipeline**
-   - YOLO (OBB) plate detection + tracking (ByteTrack/BoxMOT) + ROI gating.
-   - Bengali OCR (PaddleOCR) with language-specific dictionaries + format validation + confidence voting.
-   - Event deduplication, rate limiting, and multi-camera entry/exit logic.
+I select models and oversee release tests from RTSP ingestion through alert delivery. In a DEEPX DX-M1 benchmark, I reduced **detector post-processing time from 20.8 ms to 1.7 ms per frame**.
 
-3. **Unilever Staircase Safety — Pose-Based Compliance**  
-   - YOLO person detection + MediaPipe Pose reasoning for handrail usage & phone-use detection.
-   - Temporal state stabilization, evidence capture, and API posting via decoupled watcher services.
+### Distributed surveillance for banking
 
-4. **Factory Safety & Compliance Platform (Intrusion, PPE, Safety Violations, Throwing Detection)**  
-   - Multi-camera detection/tracking + ROI masks + hysteresis/persistence logic.
-   - Evidence-backed alerts with SQLite-based logging per camera and cooldown control.
+I designed a multi-node video analytics system for a planned rollout of **approximately 1,000 cameras** across banking sites. A shared frame buffer lets multiple analytics workers process the same feed without decoding it repeatedly.
 
-5. **AI SOP Checker (Real-time SOP Compliance Auditing System)**  
-   - Multi-process RTSP pipeline with ROI logic, snapshot evidence generation, and API reporting.
-   - Multiple SOP modules (barcode scan, weighing behavior, moisture check, layer-by-layer check) with persistent state files.
+Separate rules for intrusion, prolonged presence and camera tampering check how long each condition lasts and suppress repeat alerts before sending evidence for review.
 
-6. **Smart Space Monitoring — Retail Intelligence CV Platform**  
-   - Footfall analytics, customer–bike interaction, employee vs customer desk classification (zone hysteresis + sessions).
-   - Identity persistence + CRM capture (face/upper/full-body crops) and KPI analytics (service delay, time-to-interaction).
+### Industrial safety monitoring
 
-7. **Counterfeit Detection (Hybrid CV + DL)**  
-   - Watermark authenticity checks using classical CV + OCR verification (CLAHE + threshold search).
-   - YOLO-based counterfeit classifier deployed via Streamlit with logging and batch inference support.
+I built a system that checks vehicle speed, collision risk, restricted-area access and protective equipment use. I used a calibrated homography to map vehicle tracks from image coordinates to ground distances for speed estimation.
 
-8. **Crowd / Mob Detection (Depth-Aware Analytics)**  
-   - YOLO multi-class detection + DeepSORT tracking + monocular depth estimation (Depth-Anything-V2).
-   - Spatial clustering + heatmap smoothing + escalation logic (weapon-aware) for public-safety scenarios.
+For collision warnings, I combined tracked positions, direction of travel, closing speed and estimated time to collision. These checks help distinguish a forklift approaching a worker from one passing nearby.
+
+### Track My Container · Edge OCR
+
+I deployed container identification on a **Jetson Orin Nano**. The pipeline corrects fisheye distortion, detects rotated text with YOLO and reconstructs container numbers from horizontal or vertical markings.
+
+PaddleOCR reads the best crops from each lift. The system checks candidate numbers against the **ISO 6346 check digit** and tries another crop when a reading fails validation.
+
+### Bangla automatic number plate recognition
+
+I built an entry and exit system that tracks vehicles with ByteTrack and groups plate images by vehicle. YOLO detects angled plates, and PaddleOCR reads the Bengali text across multiple frames.
+
+The system validates district names and plate formats, weighs readings by confidence and filters duplicate events before sending them to the parking API.
+
+### Additional engineering and research projects
+
+| Project | Engineering work |
+| --- | --- |
+| Industrial procedure monitoring | Used paired cameras on **four production lines** to track each bale through barcode, weighing and quality checks. |
+| Staircase safety | Tracked wrist position relative to the handrail with MediaPipe Pose and checked for sustained phone use. |
+| Retail analytics | Combined entry counts, product interactions and service desk visits to measure customer wait times. |
+| Automated visual inspection | Straightened label images from multiple views, read barcodes and text, and matched products against a catalog. |
+| Edge AI optimization | Worked with Jetson, DEEPX and SiMa.ai hardware, benchmarking inference latency and throughput and tuning memory use. |
+| Counterfeit detection · R&D | Combined watermark checks, OCR and image classification to flag packaging for review. |
+| Crowd monitoring · R&D | Combined DeepSORT tracks, depth estimates and smoothed heatmaps to identify persistent clusters. |
 
 ---
 
