@@ -131,24 +131,30 @@ The system validates district names and plate formats, weighs readings by confid
 
 ---
 
-### 🛠 Skills and Tools:
-- **Programming**: Python (Advanced), SQL, C.
-- **Libraries**: TensorFlow, PyTorch, Pandas, NumPy, Matplotlib, Scikit-learn.
-- **Tools**: Git, Jupyter Notebook, Audacity, Adobe Photoshop, Canva.
-- **Web Development**: HTML, CSS, JavaScript.
+## 🛠 Technical Expertise
 
-### Machine Learning & AI
-- **Deep Learning Architectures**: CNNs, Vision Transformers, DenseNet, GRU.
-- **Applications**: Mental health diagnostics, caloric estimation, skin disease classification.
-- **Specializations**:
-  - Data augmentation techniques (SpecAugment, Gaussian noise, random erasing).
-  - Transfer learning and ensemble methods for deep learning.
-  - Explainable AI (XAI) for model interpretation.
+![Python, PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, PostgreSQL, Redis, React, Docker and Linux](https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,sklearn,fastapi,postgres,redis,react,docker,linux)
 
-### Computer Vision Systems Engineering
-- **Core**: Object Detection | Object Tracking | OCR Pipelines | Semantic Segmentation | Pose-Based Reasoning | Depth-Aware Reasoning  
-- **Frameworks/Tooling**: OpenCV | Ultralytics YOLO | PaddleOCR | MediaPipe | DeepSORT | ByteTrack / BoxMOT | Streamlit  
-- **Production**: RTSP Pipelines | Multi-Process / Multi-Threaded Systems | ROI Masking | Temporal Hysteresis | Evidence Generation | API Integration | SQLite Logging | Edge Deployment Concepts | Validation-Driven Postprocessing
+<details>
+<summary><strong>Explore tools and skills by domain</strong></summary>
+
+| Domain | Technologies & Expertise |
+| --- | --- |
+| **Programming** | Python, SQL, TypeScript, JavaScript, C |
+| **Machine Learning** | PyTorch, TensorFlow, Keras, Scikit-learn, CNNs, Vision Transformers, XAI |
+| **Computer Vision** | OpenCV, YOLO, YOLOE, ByteTrack, BoT-SORT, DeepSORT, InsightFace, MediaPipe |
+| **OCR & Document AI** | PaddleOCR, Tesseract, RapidOCR, DeepSeek-OCR, Document Intelligence |
+| **Agentic AI & LLMs** | LangGraph, RAG, Multi-Agent Systems, Tool Calling, Human-in-the-Loop, LLM Evaluation |
+| **LLM Infrastructure** | Ollama, vLLM, OpenAI-compatible APIs, Anthropic API |
+| **Edge AI** | NVIDIA Jetson, DEEPX, SiMa.ai, ONNX, TensorRT, FP16/INT8 |
+| **Video Engineering** | RTSP, GStreamer, NVDEC, Multiprocessing, Shared Memory, Multi-GPU Scheduling |
+| **Backend & APIs** | FastAPI, Pydantic, SQLAlchemy, REST, WebSockets, Redis |
+| **Databases & Retrieval** | PostgreSQL, SQLite, FAISS, pgvector, BM25, Hybrid Search |
+| **Frontend** | React, Next.js, SolidJS, Streamlit |
+| **DevOps & Observability** | Docker, Linux, Git, systemd, OpenTelemetry, Prometheus |
+| **Testing & Validation** | Pytest, Playwright, Locust, Model Benchmarking, Integration Testing |
+
+</details>
 
 ---
 
