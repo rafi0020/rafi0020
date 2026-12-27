@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-label="Google Scholar">
+  <title>Google Scholar</title>
+  <rect width="156" height="34" rx="7" fill="#265FBD"/>
+  <!-- Icon from Simple Icons 11.15.0 (CC0), icons/googlescholar.svg -->
+  <g fill="#fff" transform="translate(11 8) scale(.75)"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></g>
+  <text x="91.5" y="22" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14" fill="#fff">Google Scholar</text>
+</svg>

@@ -167,12 +167,14 @@ The system validates district names and plate formats, weighs readings by confid
 </picture>
 
 
-## 📫 Connect with Me
+## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-333333?style=flat&logo=linkedin)](https://www.linkedin.com/in/rafi009)
-[![Google Scholar](https://img.shields.io/badge/-Google_Scholar-333333?style=flat&logo=google-chrome)](https://scholar.google.com/citations?user=ORj6wioAAAAJ&hl=en)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-333333?style=flat&logo=about.me)](https://www.rafiulislam.me)
+I'm interested in collaborating on applied machine learning, computer vision, edge AI, agentic systems and computational healthcare research.
 
----
+Whether you're building an AI product, exploring a research collaboration or discussing an engineering opportunity, feel free to reach out.
 
-⭐ Thank you for visiting my profile! If you’re working on **computational healthcare**, **voice/speech ML**, or **safety-critical computer vision**, feel free to connect—I am always eager to collaborate on innovative research projects and explore cutting-edge technologies.
+[![Portfolio](assets/contact/portfolio.svg)](https://www.rafiulislam.me)
+[![LinkedIn](assets/contact/linkedin.svg)](https://www.linkedin.com/in/rafi009)
+[![Google Scholar](assets/contact/googlescholar.svg)](https://scholar.google.com/citations?user=ORj6wioAAAAJ&hl=en)
+[![ResearchGate](assets/contact/researchgate.svg)](https://www.researchgate.net/profile/Rafiul-Islam-13)
+[![ORCID](assets/contact/orcid.svg)](https://orcid.org/0009-0008-6299-5505)
