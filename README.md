@@ -24,15 +24,14 @@ Alongside engineering, I research computational healthcare, exploring how deep l
 
 ### 🏆 Highlights:
 
-- ## 🔍 **Research Interests**:
-  - Mental health diagnostics through voice data.
-  - Signal processing and spectrogram-based feature extraction.
-  - Enhancing diagnostic accuracy in healthcare through advanced transfer learning methods.
-  - Deploy Deep learning architectures like CNNs, ViT's, GRU, Multi-Path based network.
-  - Improving transparency in AI diagnostics using XAI techniques.
-  - Innovating hybrid quantum-classical architectures for solving complex healthcare challenges.
-  - **Reliable, real-time industrial AI** (safety, compliance, inspection) using detection, tracking, OCR, pose-based reasoning, and temporal logic.
-  - **Robustness-first AI engineering**: validation-driven pipelines, edge constraints, evidence generation, and API-integrated deployments.
+## 🔬 Research Interests
+
+- **Computer Vision** — Multi-object tracking, open-vocabulary detection, segmentation, pose estimation and temporal event understanding.
+- **Edge AI** — Hardware-aware inference, model optimization, quantization and resource-efficient deployment on GPUs and NPUs.
+- **Agentic AI** — Multi-agent orchestration, tool-using language models, retrieval-augmented generation and human-in-the-loop systems.
+- **Computational Healthcare** — Voice-based mental health assessment, biomedical signal processing and medical image analysis.
+- **Trustworthy AI** — Explainability, uncertainty estimation, robustness, model evaluation and evidence-based decision-making.
+- **Deep Learning** — Vision Transformers, hybrid neural architectures, multimodal learning and self-supervised representation learning.
 
 - ## 📚 **Research Papers**:
   - [Mental Health Diagnosis From Voice Data Using Convolutional Neural Networks and Vision Transformers](https://doi.org/10.1016/j.jvoice.2024.10.010)
