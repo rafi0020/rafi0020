@@ -121,19 +121,13 @@ The system validates district names and plate formats, weighs readings by confid
 
 ---
 
-### 🎓 Academic Projects:
-     
-1. **[BlockMedix AI: Decentralized Healthcare Management System](https://github.com/rafi0020/BlockMedix_AI)**  
-   - Blockchain-powered healthcare platform integrated with AI diagnostics.
-   - Features secure patient record storage, smart contracts, and real-time disease diagnostics.
+## 🎓 Academic Projects
 
-2. **[Smart Dining: Caloric Display for Bangladeshi Restaurants](https://github.com/rafi0020/Smart_Dining_Caloric_Display)**  
-   - Developed an AI-based system to estimate the caloric content of Bangladeshi dishes.
-   - Integrated regression models with a user-friendly interface for real-time caloric prediction.
-
-3. **Predicting Physical Activity Levels Using Machine Learning**  
-   - Explored Logistic Regression, Decision Tree, and Random Forest models to predict activity levels.
-   - Achieved 78.02% accuracy using Random Forest with advanced feature selection.
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [BlockMedix AI](https://github.com/rafi0020/BlockMedix_AI) | Decentralized healthcare management and AI diagnostics | Blockchain, Smart Contracts, Deep Learning |
+| [Smart Dining](https://github.com/rafi0020/Smart_Dining_Caloric_Display) | Calorie estimation for Bangladeshi cuisine | Machine Learning, Regression |
+| [Physical Activity Prediction](https://github.com/rafi0020/Physical_Activity_Prediction) | Activity classification with 78.02% accuracy | Random Forest, Logistic Regression |
 
 ---
 
