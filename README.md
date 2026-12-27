@@ -61,36 +61,17 @@ Alongside engineering, I research computational healthcare, exploring how deep l
 
 ---
 
-### 🧠 Research Projects:
+## 🧠 Research Projects
 
-1. **Mental Health Diagnosis Using CNNs and Vision Transformers**  
-   - Developed a hybrid ViT-CNN model to classify psychological stability using voice spectrograms.
-   - Achieved 91% accuracy by leveraging CNNs for local patterns and Vision Transformers for long-range dependencies.
-   - Published in the **Journal of Voice (Q1)**.
-
-2. **Transfer Learning for Mental Stability Classification**  
-   - Proposed a transfer learning pipeline with DenseNet121 achieving 94% accuracy and 99% AUC.
-   - Addressed data imbalance with SpecAugment and Gaussian noise.
-
-3. **Bengali Vocal Spectrum Dataset**  
-   - Created the first open-source Bengali voice dataset for psychological stability analysis.
-   - Extracted features with log-mel spectrograms for mental health research.
-   - 85 recordings (4.65 hours) with a 48,000 Hz sampling rate, 128 mel bands, and 2048 window size.
-
-4. **Skin Cancer Diagnosis Using Computer Vision**  
-   - Implemented a deep learning-based diagnostic system for skin cancer classification.
-   - Enhanced model explainability with saliency maps for improved transparency.
-
-5. **Hybrid Deep Models for Mental Health Detection with XAI Techniques** 
-   - Integrated DenseNet, ViTs, and GRU to detect mental instability.
-   - Employed Explainable AI (XAI) to interpret decision-making processes.
-     
-6. **Self-Supervised Learning with Vision Transformer (ViT) for Noisy Real-World Data**  
-   - Leveraged self-supervised learning and ensemble techniques to classify mental stability from unprocessed, noisy data.
-     
-7. **Hybrid Quantum-Classical Neural Network (H-QCNN) for Voice Analysis**  
-   - Designing a hybrid model combining quantum circuits for feature extraction with classical CNN layers for classification.
-   - Will apply to voice spectrograms to enhance classification accuracy.
+| Project | Method | Reported result or status | Links |
+| --- | --- | --- | --- |
+| Bengali speech classification | Hybrid CNN–ViT on log-mel spectrograms | **91%** accuracy | [Journal article](https://doi.org/10.1016/j.jvoice.2024.10.010) · [Code](https://github.com/rafi0020/Mental_Health_Diagnosis_Voice_with_ViT-CNN) |
+| Transfer learning for mental stability classification | Pretrained DenseNet121 on augmented spectrograms, then fine-tuned on original data | **94%** accuracy, **0.99** AUC | [Preprint](https://arxiv.org/abs/2601.16793) |
+| Bengali Vocal Spectrum (BVS) | Processed 48 kHz Bengali speech and generated spectrograms from two-second clips | **85 recordings** totaling about **4.65 hours** | [Dataset v2](https://data.mendeley.com/datasets/s5j25b5tjk/2) |
+| Skin lesion classification | DCNN on HAM10000 with saliency and attention maps | **91.43%** test accuracy on the 80/10/10 split | [Preprint, Table 3](https://arxiv.org/pdf/2501.18161#page=15) · [Code](https://github.com/rafi0020/Skin_Cancer_Detection) |
+| Explainable voice classification | DenseNet–ViT–GRU with Grad-CAM, LIME and SHAP | **0.962** mean AUC across folds (preliminary) | [Project](https://www.rafiulislam.me/projects/hybrid-densevitgru-xai/) |
+| Self-supervised learning for noisy speech | Masked spectrogram reconstruction followed by ViT fine-tuning | **84.90%** ensemble accuracy on noisy speech (preliminary) | [Project](https://www.rafiulislam.me/projects/selfsupervised-vit-noisy-voice/) |
+| Quantum–classical voice analysis | Quantum feature extraction from voice spectrograms with a classical classifier | Proposed architecture | — |
 
 ---
 
