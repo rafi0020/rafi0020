@@ -160,7 +160,11 @@ The system validates district names and plate formats, weighs readings by confid
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](images/userstats.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./images/activity-light.svg">
+  <img src="./images/activity-light.svg" width="864" alt="GitHub activity over the last 12 weeks, public repository count and language distribution by code size">
+</picture>
 
 
 ## 📫 Connect with Me
