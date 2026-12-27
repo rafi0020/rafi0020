@@ -1,6 +1,19 @@
 ## Hi there, I'm MD Rafiul Islam 👋  
 ### 💻 Researcher | Machine Learning & AI Engineer (Computer Vision + Computational Healthcare)
 
+## Agentic AI projects
+
+- **[FinOps Agent](https://github.com/rafi0020/FinOps-Agent)** — answers finance questions with read-only SQL and traceable figures. [Demo](https://rafi0020.github.io/FinOps-Agent/)
+- **[VoiceOps](https://github.com/rafi0020/VoiceOps)** — voice agent for customer service, built on LangGraph. [Demo](https://rafi0020.github.io/VoiceOps/)
+- **[DocIntel](https://github.com/rafi0020/DocIntel)** — reads invoices and scans, and never accepts a value it can't find on the page. [Demo](https://rafi0020.github.io/DocIntel/)
+- **[AgentOps](https://github.com/rafi0020/AgentOps)** — traces, evaluations and release gates for LLM apps. [Demo](https://rafi0020.github.io/AgentOps/)
+- **[ProcureMind](https://github.com/rafi0020/ProcureMind)** — matches invoices, orders and receipts, and sends exceptions to a person. [Demo](https://rafi0020.github.io/ProcureMind/)
+- **[Drishti](https://github.com/rafi0020/Drishti)** — a multi-agent hub for computer vision work. [Demo](https://rafi0020.github.io/Drishti/)
+
+[Visit my portfolio for case studies](https://www.rafiulislam.me).
+
+---
+
 I’m a computer science researcher and applied ML engineer working at the intersection of **computational healthcare** and **trustworthy AI**.My core research treats **voice analysis as a vision-driven learning problem**—transforming Bengali speech into **time–frequency representations** (log-mel / mel spectrograms) and learning with **CNNs, Vision Transformers (ViTs), and hybrid CNN–Transformer models** to support **scalable, clinically meaningful, and interpretable** psychological stability assessment.
 
 Alongside research, I build **production-grade, real-time computer vision systems** for industrial safety, compliance, inspection, and anomaly detection—designed with a **validation-first** mindset (temporal reasoning, state machines, evidence logging, and robust deployment).
@@ -96,20 +109,6 @@ Alongside research, I build **production-grade, real-time computer vision system
 8. **Crowd / Mob Detection (Depth-Aware Analytics)**  
    - YOLO multi-class detection + DeepSORT tracking + monocular depth estimation (Depth-Anything-V2).
    - Spatial clustering + heatmap smoothing + escalation logic (weapon-aware) for public-safety scenarios.
-
----
-
-## Agentic AI Projects
-
-I build LLM applications with evaluation, traceable decisions, and human review where the workflow calls for it.
-
-- **AgentOps** helps teams observe, evaluate, and release LLM applications using OpenTelemetry traces, dataset scoring, and release gates.
-- **DocIntel** extracts and validates information from invoices, scans, and ledgers, with hybrid search and a review interface.
-- **FinOps Agent** answers finance questions with read-only SQL and traceable calculations.
-- **ProcureMind** matches invoices, purchase orders, and goods receipts, then routes exceptions for approval with supporting evidence.
-- **VoiceOps** is a browser-based customer service voice agent that handles policy and billing questions, opens tickets, and hands off to a person when needed.
-
-[Visit my portfolio for case studies](https://www.rafiulislam.me).
 
 ---
 
